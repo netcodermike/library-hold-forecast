@@ -1,0 +1,14 @@
+{
+  "returns": [
+    2,
+    7
+  ],
+  "loanDays": 10,
+  "holds": [
+    "Mina",
+    "Jo",
+    "Uma",
+    "Alex",
+    "Kai"
+  ]
+}

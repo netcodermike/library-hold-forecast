@@ -1,0 +1,10 @@
+{
+  "command": [
+    "{python}",
+    "app.py"
+  ],
+  "expected": {
+    "first": "Mina",
+    "lastDay": 22
+  }
+}
