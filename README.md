@@ -19,3 +19,7 @@ Return dates are nonnegative day offsets. Holds are ordered and each borrow occu
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Report field `nextAvailableDay`
+
+Forecasts the earliest pickup day for a new hold after the entire queue is assigned. Input files can use UTF-8 with or without a byte order mark.
